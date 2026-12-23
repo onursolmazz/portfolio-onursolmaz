@@ -37,7 +37,10 @@
     "project_ecommerce_description": "Modern e-commerce application including product listing, basket management, user verification and order processes.",
     "experience_title": "Work Experience",
     "experience_role_1": "Software Engineering Intern",
-    "experience_period_1": "June 2024 — August 2024",
+
+    "project_toyshop_title": "Toyshop – Second-hand Toy Marketplace",
+    "project_toyshop_description": "Full-stack e-commerce platform for second-hand toys, featuring a Laravel REST API, guest checkout, stock reservation, order tracking and an administration panel.",
+    "project_live_demo": "Live Demo",    "experience_period_1": "June 2024 — August 2024",
     "experience_description_1": "I took part in software development processes during my 2-month summer internship. By working with the development team, I gained experience in the development and maintenance processes of web-based applications.",
     "experience_role_2": "Software Developer",
     "experience_period_2": "February 2026 — Ongoing",
