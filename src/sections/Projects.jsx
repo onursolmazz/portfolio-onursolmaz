@@ -17,9 +17,10 @@ const icons = [
   HiOutlineClipboardCheck,
   HiOutlineChatAlt2,
   HiOutlineShoppingCart,
+  HiOutlineShoppingCart,
 ];
 
-const colors = ["#f16a6a", "#5b8def", "#4fd18b", "#f5c243", "#b06ce8"];
+const colors = ["#f16a6a", "#5b8def", "#4fd18b", "#f5c243", "#b06ce8", "#31b5b3"];
 
 function Projects() {
   return (
@@ -95,6 +96,16 @@ function Projects() {
 
                     {project.technologies.slice(0, 2).join(" · ")}
                   </span>
+                  {project.demo && (
+                    <a
+                      href={project.demo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}
+                    >
+                      {_("project_live_demo")} ↗
+                    </a>
+                  )}
                 </div>
               </motion.div>
             );
