@@ -76,6 +76,15 @@ const projectsData = [
     github: "https://github.com/onursolmaz/e-commerce",
     demo: "",
   },
+  {
+    id: 6,
+    title: "project_toyshop_title",
+    description: "project_toyshop_description",
+    image: "",
+    technologies: ["Laravel", "JavaScript", "PHP", "REST API"],
+    github: "",
+    demo: "https://toyshop-frontend-p4rx.onrender.com/",
+  },
 ];
 
 export default projectsData;
