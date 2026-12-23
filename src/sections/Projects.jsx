@@ -9,6 +9,7 @@ import {
   HiOutlineChatAlt2,
   HiOutlineShoppingCart,
   HiOutlineCode,
+  HiOutlineExternalLink,
 } from "react-icons/hi";
 
 const icons = [
@@ -84,7 +85,10 @@ function Projects() {
 
                 <p>{_(project.description)}</p>
 
-                <div className="project_card_footer">
+                <div
+                  className="project_card_footer"
+                  style={project.demo ? { flexWrap: "wrap", gap: "0.75rem" } : undefined}
+                >
                   <span className="project_tech">
                     <span
                       className="project_dot"
@@ -97,14 +101,32 @@ function Projects() {
                     {project.technologies.slice(0, 2).join(" · ")}
                   </span>
                   {project.demo && (
-                    <a
+                    <motion.a
                       href={project.demo}
                       target="_blank"
                       rel="noopener noreferrer"
-                      style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}
+                      whileHover={{ y: -2, backgroundColor: "#a3e7e4" }}
+                      whileTap={{ scale: 0.97 }}
+                      style={{
+                        display: "inline-flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        gap: "0.4rem",
+                        padding: "0.55rem 0.85rem",
+                        borderRadius: "0.65rem",
+                        backgroundColor: "#c5f1ee",
+                        border: "1px solid #79cbc5",
+                        color: "#124b48",
+                        textDecoration: "none",
+                        fontSize: "0.85rem",
+                        fontWeight: 600,
+                        lineHeight: 1.2,
+                        whiteSpace: "nowrap",
+                      }}
                     >
-                      {_("project_live_demo")} ↗
-                    </a>
+                      {_("project_live_demo")}
+                      <HiOutlineExternalLink aria-hidden="true" size={16} />
+                    </motion.a>
                   )}
                 </div>
               </motion.div>
