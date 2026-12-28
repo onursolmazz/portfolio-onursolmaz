@@ -98,7 +98,7 @@ function Projects() {
                       }}
                     />
 
-                    {project.technologies.slice(0, 2).join(" · ")}
+                    {project.technologies.slice(0, project.technologyLimit ?? 2).join(" · ")}
                   </span>
                   {project.demo && (
                     <motion.a
@@ -124,7 +124,7 @@ function Projects() {
                         whiteSpace: "nowrap",
                       }}
                     >
-                      {_("project_live_demo")}
+                      {_(project.demoLabel ?? "project_live_demo")}
                       <HiOutlineExternalLink aria-hidden="true" size={16} />
                     </motion.a>
                   )}
