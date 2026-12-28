@@ -81,7 +81,7 @@ const projectsData = [
     title: "project_toyshop_title",
     description: "project_toyshop_description",
     image: "",
-    technologies: ["Laravel", "JavaScript", "PHP", "REST API"],
+    technologies: ["React", "Laravel"],
     github: "",
     demo: "https://toyshop-frontend-p4rx.onrender.com/",
   },
