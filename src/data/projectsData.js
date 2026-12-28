@@ -1,5 +1,14 @@
 const projectsData = [
   {
+    id: 7,
+    title: "project_aracafe_title",
+    description: "project_aracafe_description",
+    image: "",
+    technologies: ["React", "Tailwind CSS"],
+    github: "",
+    demo: "https://aracafedidim.com",
+  },
+  {
     id: 1,
     title: "project_vidipass_title",
     description: "project_vidipass_description",
