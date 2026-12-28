@@ -1,4 +1,6 @@
 {
+    "project_aracafe_title": "Ara Cafe – Dijital QR Menü",
+    "project_aracafe_description": "Ara Cafe için geliştirdiğim, QR kodla erişilebilen mobil uyumlu dijital menü. Kategori bazlı ürün listeleme, ürün görselleri ve fiyat gösterimi sunar.",
     "project_toyshop_title": "Toyshop – İkinci El Oyuncak Pazaryeri",
     "project_toyshop_description": "İkinci el oyuncaklar için geliştirdiğim full-stack e-ticaret platformu. Laravel REST API, misafir alışverişi, stok rezervasyonu, sipariş takibi ve yönetim paneli içerir.",
     "project_live_demo": "Canlı Demo",
